@@ -22,7 +22,7 @@ def init_db():
     return db.open_table("docling")
 
 
-def get_context(query: str, table, num_results: int = 5) -> str:
+def get_context(query: str, table, num_results: int = 3) -> str:
     """Search the database for relevant context.
 
     Args:
@@ -80,7 +80,7 @@ def get_chat_response(messages, context: str) -> str:
 
     # Create the streaming response
     stream = client.chat.completions.create(
-        model="gpt-5.2-mini",
+        model="gpt-5.2",
         messages=messages_with_context,
         temperature=0.7,
         stream=True,

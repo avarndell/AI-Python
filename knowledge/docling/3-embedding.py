@@ -40,6 +40,8 @@ chunker = HybridChunker(
 chunk_iter = chunker.chunk(dl_doc=result.document)
 chunks = list(chunk_iter)
 
+chunks[0].model_dump()
+
 # --------------------------------------------------------------
 # Create a LanceDB database and table
 # --------------------------------------------------------------

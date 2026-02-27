@@ -7,7 +7,7 @@ from pydantic import BaseModel, HttpUrl
 client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
 converter = DocumentConverter()
 
-MODEL = "gpt-4.1-nano"
+MODEL = "gpt-5.2"
 
 # --------------------------------------------------------------
 # Define the output model

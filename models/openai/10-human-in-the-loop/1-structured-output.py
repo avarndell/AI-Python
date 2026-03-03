@@ -8,6 +8,8 @@ This pattern uses Pydantic models and a router to:
 
 No tool calls - only chained LLM calls with structured output.
 
+Not for production use - just a demo of the pattern.
+
 Run: python 1-structured-output.py
 """
 
